@@ -6,3 +6,5 @@ results/quick/
 report/*.aux
 report/*.log
 report/*.out
+*.shard*
+report/*.toc

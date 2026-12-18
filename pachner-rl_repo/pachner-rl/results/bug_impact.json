@@ -1,0 +1,46 @@
+{
+ "seeds": 10,
+ "states_with_impossible_moves": 0.22391111111111112,
+ "per_method": {
+  "rl": {
+   "attempted": 11250,
+   "failed": 871,
+   "failed_frac": 0.07742222222222223,
+   "failed_3-2": 365,
+   "failed_4-4": 506,
+   "failed_2-3": 0
+  },
+  "greedy": {
+   "attempted": 11250,
+   "failed": 382,
+   "failed_frac": 0.03395555555555556,
+   "failed_3-2": 304,
+   "failed_4-4": 78,
+   "failed_2-3": 0
+  },
+  "greedy_bal": {
+   "attempted": 9207,
+   "failed": 604,
+   "failed_frac": 0.06560225915064624,
+   "failed_3-2": 369,
+   "failed_4-4": 235,
+   "failed_2-3": 0
+  },
+  "greedy_plateau": {
+   "attempted": 3104,
+   "failed": 332,
+   "failed_frac": 0.10695876288659793,
+   "failed_3-2": 229,
+   "failed_4-4": 103,
+   "failed_2-3": 0
+  },
+  "random": {
+   "attempted": 9351,
+   "failed": 316,
+   "failed_frac": 0.03379317720029943,
+   "failed_3-2": 15,
+   "failed_4-4": 301,
+   "failed_2-3": 0
+  }
+ }
+}

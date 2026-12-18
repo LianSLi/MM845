@@ -8,7 +8,7 @@ import snappy
 
 from pachner.agent import PachnerQAgent, biased_choice
 from pachner.data import best_known_for_instance, get_triangulation
-from pachner.env import PachnerEnv, action_features, build_mcomplex, legal_actions
+from pachner.env import action_features, apply_action, build_mcomplex, env_from_mcomplex, legal_actions
 
 SEED = 0
 TOTAL_EPISODES = 900
@@ -48,24 +48,14 @@ def synth_episode_probability(ep):
 
 
 def _apply_moves(mc, n_moves, rng, shrink_bias):
+    """Growth-biased random scramble. It draws from the *legacy* action list (see pachner/env.py) so that,
+    for a given seed, it produces exactly the start triangulations of the original study."""
     for _ in range(n_moves):
-        acts = legal_actions(mc)
+        acts = legal_actions(mc, legacy=True)
         if not acts:
             break
         idx = biased_choice(acts, rng, shrink_bias=shrink_bias)
-        kind, *rest = acts[idx]
-        try:
-            if kind == '2-3':
-                tet, F = rest
-                mc.two_to_three(F, tet, must_succeed=False)
-            elif kind == '3-2':
-                (edge,) = rest
-                mc.three_to_two(edge.get_arrow(), must_succeed=False)
-            else:
-                (edge,) = rest
-                mc.four_to_four(edge.get_arrow(), must_succeed=False)
-        except Exception:
-            pass
+        apply_action(mc, acts[idx], rebuild=False)
         mc.rebuild()
 
 
@@ -74,10 +64,7 @@ def make_synthetic_env(name, n_scramble, max_steps, rng):
     mc = build_mcomplex(M0)
     target = len(mc.Tetrahedra)  # exact, verified true minimum
     _apply_moves(mc, n_scramble, rng, shrink_bias=SCRAMBLE_SHRINK_BIAS)
-    env = PachnerEnv.__new__(PachnerEnv)
-    env.mc = mc; env.start_count = len(mc.Tetrahedra); env.max_steps = max_steps
-    env.steps = 0; env.best_count = env.start_count
-    return env, target
+    return env_from_mcomplex(mc, max_steps), target
 
 
 def make_real_env(knot, pq, n_extra, max_steps, rng, best_known_cache):
@@ -85,10 +72,7 @@ def make_real_env(knot, pq, n_extra, max_steps, rng, best_known_cache):
     mc = build_mcomplex(T)
     target = best_known_cache[(knot, pq)]
     _apply_moves(mc, n_extra, rng, shrink_bias=SCRAMBLE_SHRINK_BIAS)
-    env = PachnerEnv.__new__(PachnerEnv)
-    env.mc = mc; env.start_count = len(mc.Tetrahedra); env.max_steps = max_steps
-    env.steps = 0; env.best_count = env.start_count
-    return env, target
+    return env_from_mcomplex(mc, max_steps), target
 
 
 def run_curriculum_episode(agent, env, target, epsilon, rng, train=True):

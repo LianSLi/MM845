@@ -1,0 +1,780 @@
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 0, "method": "greedy", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 16, "steps": 180, "secs": 1.36, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 0, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 14, "steps": 180, "secs": 1.34, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 0, "method": "greedy_look", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 11, "steps": 180, "secs": 2.15, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 0, "method": "rl_v2", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 12, "steps": 180, "secs": 2.98, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 0, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 15, "steps": 180, "secs": 3.18, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 0, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 9, "steps": 180, "secs": 2.16, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 0, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 9, "steps": 180, "secs": 1.77, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 0, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 9, "steps": 180, "secs": 1.84, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 0, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 9, "steps": 180, "secs": 1.54, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 0, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 21, "steps": 180, "secs": 3.5, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 0, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 9, "steps": 180, "secs": 2.22, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 0, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 9, "steps": 180, "secs": 2.0, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 0, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 9, "steps": 180, "secs": 2.05, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 1, "method": "greedy", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 31, "steps": 180, "secs": 1.57, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 1, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 20, "steps": 180, "secs": 1.33, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 1, "method": "greedy_look", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 9, "steps": 180, "secs": 2.38, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 1, "method": "rl_v2", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 20, "steps": 180, "secs": 3.26, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 1, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 9, "steps": 180, "secs": 2.92, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 1, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 9, "steps": 180, "secs": 2.16, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 1, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 9, "steps": 180, "secs": 2.46, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 1, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 9, "steps": 180, "secs": 2.38, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 1, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 9, "steps": 180, "secs": 2.12, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 1, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 9, "steps": 180, "secs": 3.18, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 1, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 9, "steps": 180, "secs": 2.17, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 1, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 11, "steps": 180, "secs": 2.26, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 1, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 9, "steps": 180, "secs": 3.04, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 2, "method": "greedy", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 26, "steps": 180, "secs": 0.95, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 2, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 23, "steps": 180, "secs": 0.89, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 2, "method": "greedy_look", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 24, "steps": 180, "secs": 1.52, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 2, "method": "rl_v2", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 29, "steps": 180, "secs": 3.24, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 2, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 22, "steps": 180, "secs": 2.17, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 2, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 9, "steps": 180, "secs": 2.21, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 2, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 9, "steps": 180, "secs": 2.4, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 2, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 9, "steps": 180, "secs": 2.47, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 2, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 9, "steps": 180, "secs": 2.26, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 2, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 9, "steps": 180, "secs": 2.83, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 2, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 9, "steps": 180, "secs": 2.03, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 2, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 13, "steps": 180, "secs": 2.21, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 2, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 9, "steps": 180, "secs": 2.6, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 3, "method": "greedy", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 19, "steps": 180, "secs": 1.28}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 3, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 13, "steps": 180, "secs": 1.22}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 3, "method": "greedy_look", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 9, "steps": 180, "secs": 1.91}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 3, "method": "rl_v2", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 16, "steps": 180, "secs": 3.1}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 3, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 16, "steps": 180, "secs": 2.07}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 3, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 9, "steps": 180, "secs": 1.96}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 3, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 9, "steps": 180, "secs": 2.52}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 3, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 9, "steps": 180, "secs": 2.34}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 3, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 9, "steps": 180, "secs": 2.1}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 3, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 9, "steps": 180, "secs": 2.72}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 3, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 9, "steps": 180, "secs": 1.52}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 3, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 9, "steps": 180, "secs": 1.86}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 3, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 9, "steps": 180, "secs": 1.97}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 4, "method": "greedy", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 44, "steps": 180, "secs": 1.67}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 4, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 38, "steps": 180, "secs": 1.39}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 4, "method": "greedy_look", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 15, "steps": 180, "secs": 1.93}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 4, "method": "rl_v2", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 29, "steps": 180, "secs": 3.24}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 4, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 34, "steps": 180, "secs": 3.6}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 4, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 9, "steps": 180, "secs": 2.09}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 4, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 9, "steps": 180, "secs": 2.43}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 4, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 9, "steps": 180, "secs": 2.49}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 4, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 23, "steps": 180, "secs": 2.43}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 4, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 9, "steps": 180, "secs": 3.12}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 4, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 9, "steps": 180, "secs": 2.09}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 4, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 9, "steps": 180, "secs": 1.62}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 4, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 9, "steps": 180, "secs": 2.47}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 5, "method": "greedy", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 34, "steps": 180, "secs": 1.44}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 5, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 23, "steps": 180, "secs": 1.07}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 5, "method": "greedy_look", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 12, "steps": 180, "secs": 1.71}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 5, "method": "rl_v2", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 36, "steps": 180, "secs": 3.08}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 5, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 19, "steps": 180, "secs": 3.72}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 5, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 9, "steps": 180, "secs": 3.25}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 5, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 9, "steps": 180, "secs": 2.03}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 5, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 9, "steps": 180, "secs": 2.01}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 5, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 9, "steps": 180, "secs": 2.03}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 5, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 9, "steps": 180, "secs": 2.9}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 5, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 9, "steps": 180, "secs": 2.26}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 5, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 9, "steps": 180, "secs": 2.58}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 5, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 9, "steps": 180, "secs": 2.21}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 6, "method": "greedy", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 21, "steps": 180, "secs": 1.02}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 6, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 23, "steps": 180, "secs": 1.36}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 6, "method": "greedy_look", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 21, "steps": 180, "secs": 1.46}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 6, "method": "rl_v2", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 30, "steps": 180, "secs": 3.14}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 6, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 19, "steps": 180, "secs": 3.16}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 6, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 9, "steps": 180, "secs": 2.25}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 6, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 9, "steps": 180, "secs": 2.15}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 6, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 9, "steps": 180, "secs": 2.25}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 6, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 9, "steps": 180, "secs": 1.96}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 6, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 9, "steps": 180, "secs": 2.71}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 6, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 9, "steps": 180, "secs": 1.62}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 6, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 9, "steps": 180, "secs": 2.52}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 6, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 9, "steps": 180, "secs": 2.46}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 7, "method": "greedy", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 33, "steps": 180, "secs": 1.52}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 7, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 20, "steps": 180, "secs": 1.09}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 7, "method": "greedy_look", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 9, "steps": 180, "secs": 1.83}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 7, "method": "rl_v2", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 36, "steps": 180, "secs": 3.32}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 7, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 9, "steps": 180, "secs": 3.14}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 7, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 9, "steps": 180, "secs": 3.45}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 7, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 9, "steps": 180, "secs": 2.22}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 7, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 9, "steps": 180, "secs": 2.11}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 7, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 9, "steps": 180, "secs": 2.12}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 7, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 9, "steps": 180, "secs": 2.11}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 7, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 9, "steps": 180, "secs": 2.25}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 7, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 9, "steps": 180, "secs": 2.57}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 7, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 9, "steps": 180, "secs": 2.49}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 8, "method": "greedy", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 9, "steps": 180, "secs": 1.0}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 8, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 9, "steps": 180, "secs": 1.0}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 8, "method": "greedy_look", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 9, "steps": 180, "secs": 1.32}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 8, "method": "rl_v2", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 9, "steps": 180, "secs": 2.06}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 8, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 12, "steps": 180, "secs": 2.04}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 8, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 9, "steps": 180, "secs": 3.17}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 8, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 9, "steps": 180, "secs": 1.57}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 8, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 9, "steps": 180, "secs": 1.55}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 8, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 9, "steps": 180, "secs": 1.57}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 8, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 9, "steps": 180, "secs": 3.0}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 8, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 9, "steps": 180, "secs": 1.61}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 8, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 9, "steps": 180, "secs": 1.93}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 8, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 9, "steps": 180, "secs": 1.93}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 9, "method": "greedy", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 21, "steps": 180, "secs": 1.01}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 9, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 12, "steps": 180, "secs": 1.05}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 9, "method": "greedy_look", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 9, "steps": 180, "secs": 1.56}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 9, "method": "rl_v2", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 11, "steps": 180, "secs": 2.7}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 9, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 15, "steps": 180, "secs": 2.21}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 9, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 9, "steps": 180, "secs": 2.46}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 9, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 9, "steps": 180, "secs": 1.53}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 9, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 9, "steps": 180, "secs": 1.54}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 9, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 9, "steps": 180, "secs": 1.53}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 9, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 9, "steps": 180, "secs": 2.9}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 9, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 9, "steps": 180, "secs": 2.23}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 9, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 9, "steps": 180, "secs": 1.73}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 9, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 9, "steps": 180, "secs": 1.76}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 10, "method": "greedy", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 36, "steps": 180, "secs": 1.11}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 10, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 18, "steps": 180, "secs": 1.18}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 10, "method": "greedy_look", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 9, "steps": 180, "secs": 1.46}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 10, "method": "rl_v2", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 35, "steps": 180, "secs": 2.78}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 10, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 17, "steps": 180, "secs": 3.0}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 10, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 9, "steps": 180, "secs": 2.28}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 10, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 9, "steps": 180, "secs": 1.58}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 10, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 9, "steps": 180, "secs": 1.81}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 10, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 9, "steps": 180, "secs": 1.69}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 10, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 9, "steps": 180, "secs": 2.34}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 10, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 9, "steps": 180, "secs": 1.97}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 10, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 9, "steps": 180, "secs": 1.78}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 10, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 9, "steps": 180, "secs": 1.74}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 11, "method": "greedy", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 21, "steps": 180, "secs": 1.25}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 11, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 22, "steps": 180, "secs": 1.02}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 11, "method": "greedy_look", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 12, "steps": 180, "secs": 1.42}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 11, "method": "rl_v2", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 22, "steps": 180, "secs": 2.64}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 11, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 18, "steps": 180, "secs": 2.54}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 11, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 9, "steps": 180, "secs": 2.33}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 11, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 9, "steps": 180, "secs": 1.73}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 11, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 9, "steps": 180, "secs": 1.62}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 11, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 9, "steps": 180, "secs": 1.67}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 11, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 9, "steps": 180, "secs": 2.38}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 11, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 9, "steps": 180, "secs": 1.77}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 11, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 15, "steps": 180, "secs": 1.88}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 11, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 9, "steps": 180, "secs": 1.74}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 12, "method": "greedy", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 35, "steps": 180, "secs": 1.04}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 12, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 21, "steps": 180, "secs": 1.24}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 12, "method": "greedy_look", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 26, "steps": 180, "secs": 1.65}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 12, "method": "rl_v2", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 26, "steps": 180, "secs": 2.48}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 12, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 27, "steps": 180, "secs": 2.71}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 12, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 9, "steps": 180, "secs": 2.32}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 12, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 9, "steps": 180, "secs": 1.59}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 12, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 9, "steps": 180, "secs": 1.71}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 12, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 9, "steps": 180, "secs": 1.65}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 12, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 9, "steps": 180, "secs": 2.4}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 12, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 9, "steps": 180, "secs": 1.9}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 12, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 9, "steps": 180, "secs": 1.87}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 12, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 9, "steps": 180, "secs": 1.95}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 13, "method": "greedy", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 18, "steps": 180, "secs": 1.06}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 13, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 18, "steps": 180, "secs": 0.92}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 13, "method": "greedy_look", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 16, "steps": 180, "secs": 1.36}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 13, "method": "rl_v2", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 17, "steps": 180, "secs": 2.3}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 13, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 29, "steps": 180, "secs": 2.52}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 13, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 9, "steps": 180, "secs": 2.33}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 13, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 9, "steps": 180, "secs": 1.77}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 13, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 9, "steps": 180, "secs": 1.75}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 13, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 9, "steps": 180, "secs": 1.92}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 13, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 9, "steps": 180, "secs": 2.4}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 13, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 9, "steps": 180, "secs": 1.62}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 13, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 9, "steps": 180, "secs": 1.91}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 13, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 9, "steps": 180, "secs": 1.79}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 14, "method": "greedy", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 34, "steps": 180, "secs": 0.95}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 14, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 21, "steps": 180, "secs": 1.04}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 14, "method": "greedy_look", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 12, "steps": 180, "secs": 1.41}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 14, "method": "rl_v2", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 16, "steps": 180, "secs": 2.52}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 14, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 12, "steps": 180, "secs": 2.09}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 14, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 9, "steps": 180, "secs": 2.16}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 14, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 9, "steps": 180, "secs": 1.58}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 14, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 9, "steps": 180, "secs": 1.63}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 14, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 9, "steps": 180, "secs": 1.6}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 14, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 9, "steps": 180, "secs": 2.16}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 14, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 9, "steps": 180, "secs": 1.98}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 14, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 9, "steps": 180, "secs": 1.85}
+{"manifold": "4_1(5,1)", "budget": 180, "scramble": 14, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 9, "steps": 180, "secs": 1.83}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 0, "method": "greedy", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 9, "steps": 600, "secs": 1.53, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 0, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 9, "steps": 600, "secs": 1.65, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 0, "method": "greedy_look", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 9, "steps": 600, "secs": 2.48, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 0, "method": "rl_v2", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 9, "steps": 600, "secs": 4.37, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 0, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 9, "steps": 600, "secs": 3.99, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 0, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 9, "steps": 600, "secs": 4.43, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 0, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 9, "steps": 600, "secs": 3.03, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 0, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 9, "steps": 600, "secs": 3.5, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 0, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 9, "steps": 600, "secs": 3.24, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 0, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 9, "steps": 600, "secs": 5.0, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 0, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 9, "steps": 600, "secs": 4.01, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 0, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 9, "steps": 600, "secs": 5.15, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 0, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": -2072286588429907818, "best": 9, "steps": 600, "secs": 3.71, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 1, "method": "greedy", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 9, "steps": 600, "secs": 1.53, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 1, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 12, "steps": 600, "secs": 1.47, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 1, "method": "greedy_look", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 9, "steps": 600, "secs": 2.4, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 1, "method": "rl_v2", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 13, "steps": 600, "secs": 3.98, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 1, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 13, "steps": 600, "secs": 3.82, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 1, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 9, "steps": 600, "secs": 4.13, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 1, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 9, "steps": 600, "secs": 2.55, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 1, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 9, "steps": 600, "secs": 2.58, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 1, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 9, "steps": 600, "secs": 2.65, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 1, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 9, "steps": 600, "secs": 5.31, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 1, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 9, "steps": 600, "secs": 3.34, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 1, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 9, "steps": 600, "secs": 3.72, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 1, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": 250663628233990532, "best": 9, "steps": 600, "secs": 3.72, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 2, "method": "greedy", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 9, "steps": 600, "secs": 1.58, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 2, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 11, "steps": 600, "secs": 1.65, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 2, "method": "greedy_look", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 11, "steps": 600, "secs": 2.66, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 2, "method": "rl_v2", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 26, "steps": 600, "secs": 5.75, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 2, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 17, "steps": 600, "secs": 5.1, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 2, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 9, "steps": 600, "secs": 4.72, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 2, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 9, "steps": 600, "secs": 2.96, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 2, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 9, "steps": 600, "secs": 3.64, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 2, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 9, "steps": 600, "secs": 3.14, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 2, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 9, "steps": 600, "secs": 4.53, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 2, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 9, "steps": 600, "secs": 3.47, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 2, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 9, "steps": 600, "secs": 4.2, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 2, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": -7794065093195065926, "best": 9, "steps": 600, "secs": 4.05, "check": "ok (H1 + volume)"}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 3, "method": "greedy", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 12, "steps": 600, "secs": 1.61}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 3, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 9, "steps": 600, "secs": 1.51}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 3, "method": "greedy_look", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 9, "steps": 600, "secs": 2.59}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 3, "method": "rl_v2", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 12, "steps": 600, "secs": 4.73}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 3, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 11, "steps": 600, "secs": 5.22}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 3, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 9, "steps": 600, "secs": 3.75}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 3, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 9, "steps": 600, "secs": 2.79}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 3, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 9, "steps": 600, "secs": 3.08}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 3, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 9, "steps": 600, "secs": 3.46}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 3, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 9, "steps": 600, "secs": 3.84}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 3, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 9, "steps": 600, "secs": 2.98}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 3, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 9, "steps": 600, "secs": 3.91}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 3, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": 2572590284448158037, "best": 9, "steps": 600, "secs": 3.41}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 4, "method": "greedy", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 32, "steps": 600, "secs": 2.32}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 4, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 19, "steps": 600, "secs": 2.07}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 4, "method": "greedy_look", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 13, "steps": 600, "secs": 2.52}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 4, "method": "rl_v2", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 26, "steps": 600, "secs": 5.73}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 4, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 28, "steps": 600, "secs": 6.3}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 4, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 9, "steps": 600, "secs": 3.75}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 4, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 9, "steps": 600, "secs": 2.7}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 4, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 9, "steps": 600, "secs": 3.58}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 4, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 9, "steps": 600, "secs": 3.01}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 4, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 9, "steps": 600, "secs": 4.01}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 4, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 9, "steps": 600, "secs": 3.28}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 4, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 9, "steps": 600, "secs": 3.29}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 4, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": -2633097558300211545, "best": 9, "steps": 600, "secs": 3.3}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 5, "method": "greedy", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 11, "steps": 600, "secs": 1.82}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 5, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 9, "steps": 600, "secs": 1.74}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 5, "method": "greedy_look", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 12, "steps": 600, "secs": 2.63}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 5, "method": "rl_v2", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 26, "steps": 600, "secs": 6.42}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 5, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 15, "steps": 600, "secs": 7.48}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 5, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 9, "steps": 600, "secs": 4.38}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 5, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 9, "steps": 600, "secs": 3.0}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 5, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 9, "steps": 600, "secs": 3.47}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 5, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 9, "steps": 600, "secs": 2.82}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 5, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 9, "steps": 600, "secs": 4.28}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 5, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 9, "steps": 600, "secs": 3.0}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 5, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 9, "steps": 600, "secs": 3.91}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 5, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": -4807990559661334402, "best": 9, "steps": 600, "secs": 3.73}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 6, "method": "greedy", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 12, "steps": 600, "secs": 1.65}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 6, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 19, "steps": 600, "secs": 1.84}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 6, "method": "greedy_look", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 13, "steps": 600, "secs": 3.0}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 6, "method": "rl_v2", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 12, "steps": 600, "secs": 4.45}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 6, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 15, "steps": 600, "secs": 5.65}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 6, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 9, "steps": 600, "secs": 3.98}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 6, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 9, "steps": 600, "secs": 2.79}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 6, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 9, "steps": 600, "secs": 3.83}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 6, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 9, "steps": 600, "secs": 3.13}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 6, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 9, "steps": 600, "secs": 4.12}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 6, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 9, "steps": 600, "secs": 3.25}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 6, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 9, "steps": 600, "secs": 3.72}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 6, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": -3561032368134806222, "best": 9, "steps": 600, "secs": 3.74}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 7, "method": "greedy", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 19, "steps": 600, "secs": 2.0}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 7, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 14, "steps": 600, "secs": 1.63}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 7, "method": "greedy_look", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 9, "steps": 600, "secs": 2.64}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 7, "method": "rl_v2", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 17, "steps": 600, "secs": 5.26}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 7, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 13, "steps": 600, "secs": 4.49}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 7, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 9, "steps": 600, "secs": 4.32}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 7, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 9, "steps": 600, "secs": 3.25}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 7, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 9, "steps": 600, "secs": 3.27}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 7, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 9, "steps": 600, "secs": 3.1}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 7, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 9, "steps": 600, "secs": 4.58}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 7, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 9, "steps": 600, "secs": 3.14}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 7, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 9, "steps": 600, "secs": 3.72}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 7, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": 5812897246894608122, "best": 9, "steps": 600, "secs": 3.47}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 8, "method": "greedy", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 9, "steps": 600, "secs": 1.34}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 8, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 9, "steps": 600, "secs": 1.44}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 8, "method": "greedy_look", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 9, "steps": 600, "secs": 2.41}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 8, "method": "rl_v2", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 13, "steps": 600, "secs": 4.81}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 8, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 11, "steps": 600, "secs": 4.17}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 8, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 9, "steps": 600, "secs": 4.03}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 8, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 9, "steps": 600, "secs": 2.85}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 8, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 9, "steps": 600, "secs": 3.12}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 8, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 9, "steps": 600, "secs": 2.91}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 8, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 9, "steps": 600, "secs": 4.36}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 8, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 9, "steps": 600, "secs": 3.1}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 8, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 9, "steps": 600, "secs": 3.69}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 8, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": -1416054890026377429, "best": 9, "steps": 600, "secs": 3.64}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 9, "method": "greedy", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 9, "steps": 600, "secs": 1.49}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 9, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 9, "steps": 600, "secs": 1.56}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 9, "method": "greedy_look", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 9, "steps": 600, "secs": 2.6}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 9, "method": "rl_v2", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 9, "steps": 600, "secs": 4.46}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 9, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 9, "steps": 600, "secs": 4.51}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 9, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 9, "steps": 600, "secs": 4.0}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 9, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 9, "steps": 600, "secs": 2.85}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 9, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 9, "steps": 600, "secs": 2.82}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 9, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 9, "steps": 600, "secs": 3.02}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 9, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 9, "steps": 600, "secs": 3.95}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 9, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 9, "steps": 600, "secs": 3.05}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 9, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 9, "steps": 600, "secs": 3.21}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 9, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": 934979850392466571, "best": 9, "steps": 600, "secs": 3.21}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 10, "method": "greedy", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 11, "steps": 600, "secs": 1.66}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 10, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 9, "steps": 600, "secs": 1.67}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 10, "method": "greedy_look", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 9, "steps": 600, "secs": 2.89}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 10, "method": "rl_v2", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 27, "steps": 600, "secs": 5.81}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 10, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 24, "steps": 600, "secs": 6.26}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 10, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 9, "steps": 600, "secs": 4.17}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 10, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 9, "steps": 600, "secs": 3.21}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 10, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 9, "steps": 600, "secs": 4.8}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 10, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 9, "steps": 600, "secs": 3.34}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 10, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 9, "steps": 600, "secs": 5.16}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 10, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 9, "steps": 600, "secs": 3.18}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 10, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 9, "steps": 600, "secs": 4.22}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 10, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": 3001250800772147614, "best": 9, "steps": 600, "secs": 3.52}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 11, "method": "greedy", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 9, "steps": 600, "secs": 1.64}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 11, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 12, "steps": 600, "secs": 1.56}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 11, "method": "greedy_look", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 12, "steps": 600, "secs": 2.97}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 11, "method": "rl_v2", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 25, "steps": 600, "secs": 7.64}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 11, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 14, "steps": 600, "secs": 5.95}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 11, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 9, "steps": 600, "secs": 4.42}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 11, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 9, "steps": 600, "secs": 3.29}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 11, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 9, "steps": 600, "secs": 3.29}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 11, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 9, "steps": 600, "secs": 2.97}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 11, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 9, "steps": 600, "secs": 4.57}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 11, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 9, "steps": 600, "secs": 3.59}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 11, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 9, "steps": 600, "secs": 4.1}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 11, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": -8962289251274849415, "best": 9, "steps": 600, "secs": 3.53}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 12, "method": "greedy", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 9, "steps": 600, "secs": 2.02}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 12, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 13, "steps": 600, "secs": 1.84}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 12, "method": "greedy_look", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 12, "steps": 600, "secs": 2.86}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 12, "method": "rl_v2", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 19, "steps": 600, "secs": 6.42}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 12, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 19, "steps": 600, "secs": 4.98}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 12, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 9, "steps": 600, "secs": 4.64}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 12, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 9, "steps": 600, "secs": 2.97}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 12, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 9, "steps": 600, "secs": 3.14}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 12, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 9, "steps": 600, "secs": 3.21}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 12, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 9, "steps": 600, "secs": 4.46}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 12, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 9, "steps": 600, "secs": 3.41}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 12, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 9, "steps": 600, "secs": 3.88}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 12, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": 7844807753409839012, "best": 9, "steps": 600, "secs": 3.78}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 13, "method": "greedy", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 9, "steps": 600, "secs": 1.29}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 13, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 17, "steps": 600, "secs": 1.7}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 13, "method": "greedy_look", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 9, "steps": 600, "secs": 2.7}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 13, "method": "rl_v2", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 17, "steps": 600, "secs": 4.45}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 13, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 19, "steps": 600, "secs": 4.69}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 13, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 9, "steps": 600, "secs": 3.8}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 13, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 9, "steps": 600, "secs": 2.66}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 13, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 9, "steps": 600, "secs": 3.23}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 13, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 9, "steps": 600, "secs": 2.65}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 13, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 9, "steps": 600, "secs": 4.2}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 13, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 9, "steps": 600, "secs": 2.65}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 13, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 9, "steps": 600, "secs": 3.62}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 13, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": -4158899168850980065, "best": 9, "steps": 600, "secs": 2.82}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 14, "method": "greedy", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 12, "steps": 600, "secs": 1.98}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 14, "method": "greedy_bal", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 12, "steps": 600, "secs": 1.95}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 14, "method": "greedy_look", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 9, "steps": 600, "secs": 2.65}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 14, "method": "rl_v2", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 9, "steps": 600, "secs": 4.49}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 14, "method": "rl_v2_ft", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 12, "steps": 600, "secs": 5.01}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 14, "method": "rl_v3_ens", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 9, "steps": 600, "secs": 4.13}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 14, "method": "rl_v3_s0", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 9, "steps": 600, "secs": 3.02}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 14, "method": "rl_v3_s1", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 9, "steps": 600, "secs": 3.2}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 14, "method": "rl_v3_s2", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 9, "steps": 600, "secs": 3.22}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 14, "method": "rl_v3p_ens", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 9, "steps": 600, "secs": 4.29}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 14, "method": "rl_v3p_s0", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 9, "steps": 600, "secs": 3.44}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 14, "method": "rl_v3p_s1", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 9, "steps": 600, "secs": 4.0}
+{"manifold": "4_1(5,1)", "budget": 600, "scramble": 14, "method": "rl_v3p_s2", "target": 9, "start": 100, "start_sig": 6243879545656759959, "best": 9, "steps": 600, "secs": 3.83}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 0, "method": "greedy", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 28, "steps": 180, "secs": 1.37, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 0, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 21, "steps": 180, "secs": 1.26, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 0, "method": "greedy_look", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 10, "steps": 180, "secs": 1.86, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 0, "method": "rl_v2", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 41, "steps": 180, "secs": 3.3, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 0, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 22, "steps": 180, "secs": 2.98, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 0, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 10, "steps": 180, "secs": 2.45, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 0, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 10, "steps": 180, "secs": 1.97, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 0, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 10, "steps": 180, "secs": 2.01, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 0, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 10, "steps": 180, "secs": 2.06, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 0, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 10, "steps": 180, "secs": 3.24, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 0, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 10, "steps": 180, "secs": 2.02, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 0, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 10, "steps": 180, "secs": 2.09, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 0, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 10, "steps": 180, "secs": 2.03, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 1, "method": "greedy", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 17, "steps": 180, "secs": 1.14, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 1, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 23, "steps": 180, "secs": 1.33, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 1, "method": "greedy_look", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 10, "steps": 180, "secs": 1.53, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 1, "method": "rl_v2", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 18, "steps": 180, "secs": 3.01, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 1, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 10, "steps": 180, "secs": 2.64, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 1, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 10, "steps": 180, "secs": 2.41, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 1, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 10, "steps": 180, "secs": 1.89, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 1, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 10, "steps": 180, "secs": 2.05, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 1, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 10, "steps": 180, "secs": 1.72, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 1, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 10, "steps": 180, "secs": 2.67, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 1, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 10, "steps": 180, "secs": 2.19, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 1, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 10, "steps": 180, "secs": 3.04, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 1, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 10, "steps": 180, "secs": 2.32, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 2, "method": "greedy", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 29, "steps": 180, "secs": 1.23, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 2, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 23, "steps": 180, "secs": 1.31, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 2, "method": "greedy_look", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 18, "steps": 180, "secs": 1.79, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 2, "method": "rl_v2", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 19, "steps": 180, "secs": 2.77, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 2, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 25, "steps": 180, "secs": 2.74, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 2, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 10, "steps": 180, "secs": 2.59, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 2, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 10, "steps": 180, "secs": 1.94, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 2, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 10, "steps": 180, "secs": 1.82, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 2, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 10, "steps": 180, "secs": 1.84, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 2, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 10, "steps": 180, "secs": 2.56, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 2, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 10, "steps": 180, "secs": 2.26, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 2, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 10, "steps": 180, "secs": 2.28, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 2, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 14, "steps": 180, "secs": 2.45, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 3, "method": "greedy", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 17, "steps": 180, "secs": 1.13}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 3, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 16, "steps": 180, "secs": 1.16}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 3, "method": "greedy_look", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 10, "steps": 180, "secs": 1.94}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 3, "method": "rl_v2", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 21, "steps": 180, "secs": 3.05}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 3, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 12, "steps": 180, "secs": 2.47}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 3, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 10, "steps": 180, "secs": 2.9}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 3, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 10, "steps": 180, "secs": 1.82}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 3, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 10, "steps": 180, "secs": 1.93}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 3, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 10, "steps": 180, "secs": 1.98}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 3, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 10, "steps": 180, "secs": 2.68}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 3, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 10, "steps": 180, "secs": 2.87}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 3, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 10, "steps": 180, "secs": 2.17}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 3, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 10, "steps": 180, "secs": 2.06}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 4, "method": "greedy", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 30, "steps": 180, "secs": 1.12}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 4, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 16, "steps": 180, "secs": 1.04}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 4, "method": "greedy_look", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 10, "steps": 180, "secs": 1.69}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 4, "method": "rl_v2", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 32, "steps": 180, "secs": 3.37}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 4, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 27, "steps": 180, "secs": 3.34}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 4, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 10, "steps": 180, "secs": 2.18}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 4, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 10, "steps": 180, "secs": 1.78}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 4, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 10, "steps": 180, "secs": 1.82}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 4, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 10, "steps": 180, "secs": 1.71}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 4, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 10, "steps": 180, "secs": 2.36}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 4, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 10, "steps": 180, "secs": 1.75}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 4, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 10, "steps": 180, "secs": 2.16}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 4, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 10, "steps": 180, "secs": 1.95}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 5, "method": "greedy", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 35, "steps": 180, "secs": 1.38}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 5, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 24, "steps": 180, "secs": 1.45}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 5, "method": "greedy_look", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 10, "steps": 180, "secs": 1.88}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 5, "method": "rl_v2", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 27, "steps": 180, "secs": 3.27}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 5, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 29, "steps": 180, "secs": 3.18}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 5, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 10, "steps": 180, "secs": 2.71}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 5, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 10, "steps": 180, "secs": 1.72}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 5, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 10, "steps": 180, "secs": 2.02}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 5, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 10, "steps": 180, "secs": 1.9}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 5, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 11, "steps": 180, "secs": 2.5}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 5, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 10, "steps": 180, "secs": 2.15}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 5, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 10, "steps": 180, "secs": 2.34}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 5, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 10, "steps": 180, "secs": 2.06}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 6, "method": "greedy", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 37, "steps": 180, "secs": 1.21}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 6, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 28, "steps": 180, "secs": 1.25}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 6, "method": "greedy_look", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 10, "steps": 180, "secs": 1.76}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 6, "method": "rl_v2", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 29, "steps": 180, "secs": 2.94}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 6, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 29, "steps": 180, "secs": 3.07}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 6, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 10, "steps": 180, "secs": 3.01}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 6, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 10, "steps": 180, "secs": 2.22}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 6, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 10, "steps": 180, "secs": 2.39}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 6, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 10, "steps": 180, "secs": 1.96}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 6, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 10, "steps": 180, "secs": 3.1}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 6, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 10, "steps": 180, "secs": 2.54}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 6, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 10, "steps": 180, "secs": 1.95}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 6, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 10, "steps": 180, "secs": 2.09}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 7, "method": "greedy", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 34, "steps": 180, "secs": 1.19}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 7, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 11, "steps": 180, "secs": 1.12}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 7, "method": "greedy_look", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 13, "steps": 180, "secs": 1.58}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 7, "method": "rl_v2", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 28, "steps": 180, "secs": 3.43}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 7, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 14, "steps": 180, "secs": 2.55}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 7, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 10, "steps": 180, "secs": 3.23}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 7, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 10, "steps": 180, "secs": 2.52}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 7, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 10, "steps": 180, "secs": 2.24}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 7, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 11, "steps": 180, "secs": 1.79}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 7, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 11, "steps": 180, "secs": 2.59}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 7, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 10, "steps": 180, "secs": 1.86}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 7, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 10, "steps": 180, "secs": 2.22}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 7, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 10, "steps": 180, "secs": 2.97}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 8, "method": "greedy", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 37, "steps": 180, "secs": 1.9}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 8, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 21, "steps": 180, "secs": 1.32}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 8, "method": "greedy_look", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 10, "steps": 180, "secs": 1.62}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 8, "method": "rl_v2", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 33, "steps": 180, "secs": 3.17}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 8, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 35, "steps": 180, "secs": 4.09}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 8, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 10, "steps": 180, "secs": 2.46}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 8, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 10, "steps": 180, "secs": 1.89}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 8, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 10, "steps": 180, "secs": 1.94}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 8, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 10, "steps": 180, "secs": 1.89}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 8, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 10, "steps": 180, "secs": 3.75}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 8, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 10, "steps": 180, "secs": 2.15}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 8, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 10, "steps": 180, "secs": 2.04}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 8, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 19, "steps": 180, "secs": 2.34}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 9, "method": "greedy", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 24, "steps": 180, "secs": 1.32}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 9, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 19, "steps": 180, "secs": 1.25}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 9, "method": "greedy_look", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 10, "steps": 180, "secs": 1.82}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 9, "method": "rl_v2", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 30, "steps": 180, "secs": 3.07}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 9, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 17, "steps": 180, "secs": 2.65}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 9, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 10, "steps": 180, "secs": 2.49}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 9, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 10, "steps": 180, "secs": 1.88}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 9, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 10, "steps": 180, "secs": 1.97}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 9, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 10, "steps": 180, "secs": 1.93}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 9, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 10, "steps": 180, "secs": 2.39}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 9, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 10, "steps": 180, "secs": 1.87}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 9, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 10, "steps": 180, "secs": 2.03}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 9, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 10, "steps": 180, "secs": 2.07}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 10, "method": "greedy", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 25, "steps": 180, "secs": 1.18}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 10, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 22, "steps": 180, "secs": 1.1}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 10, "method": "greedy_look", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 10, "steps": 180, "secs": 1.68}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 10, "method": "rl_v2", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 36, "steps": 180, "secs": 3.39}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 10, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 32, "steps": 180, "secs": 3.03}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 10, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 10, "steps": 180, "secs": 2.88}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 10, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 10, "steps": 180, "secs": 2.37}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 10, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 10, "steps": 180, "secs": 2.31}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 10, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 10, "steps": 180, "secs": 2.38}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 10, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 10, "steps": 180, "secs": 2.66}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 10, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 10, "steps": 180, "secs": 2.42}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 10, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 10, "steps": 180, "secs": 2.62}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 10, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 10, "steps": 180, "secs": 2.7}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 11, "method": "greedy", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 33, "steps": 180, "secs": 1.99}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 11, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 31, "steps": 180, "secs": 1.62}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 11, "method": "greedy_look", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 34, "steps": 180, "secs": 2.45}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 11, "method": "rl_v2", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 25, "steps": 180, "secs": 4.17}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 11, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 26, "steps": 180, "secs": 4.18}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 11, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 10, "steps": 180, "secs": 2.8}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 11, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 10, "steps": 180, "secs": 2.22}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 11, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 10, "steps": 180, "secs": 2.4}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 11, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 10, "steps": 180, "secs": 3.17}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 11, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 11, "steps": 180, "secs": 2.66}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 11, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 10, "steps": 180, "secs": 2.41}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 11, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 10, "steps": 180, "secs": 2.24}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 11, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 10, "steps": 180, "secs": 2.17}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 12, "method": "greedy", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 17, "steps": 180, "secs": 1.24}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 12, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 11, "steps": 180, "secs": 1.28}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 12, "method": "greedy_look", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 10, "steps": 180, "secs": 1.63}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 12, "method": "rl_v2", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 30, "steps": 180, "secs": 3.46}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 12, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 26, "steps": 180, "secs": 3.16}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 12, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 10, "steps": 180, "secs": 2.95}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 12, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 10, "steps": 180, "secs": 2.32}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 12, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 10, "steps": 180, "secs": 2.24}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 12, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 10, "steps": 180, "secs": 2.27}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 12, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 10, "steps": 180, "secs": 2.7}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 12, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 10, "steps": 180, "secs": 1.99}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 12, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 11, "steps": 180, "secs": 2.23}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 12, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 21, "steps": 180, "secs": 2.73}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 13, "method": "greedy", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 22, "steps": 180, "secs": 1.61}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 13, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 20, "steps": 180, "secs": 1.26}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 13, "method": "greedy_look", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 25, "steps": 180, "secs": 1.76}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 13, "method": "rl_v2", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 33, "steps": 180, "secs": 2.91}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 13, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 18, "steps": 180, "secs": 3.27}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 13, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 10, "steps": 180, "secs": 3.8}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 13, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 10, "steps": 180, "secs": 2.34}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 13, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 10, "steps": 180, "secs": 1.84}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 13, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 10, "steps": 180, "secs": 1.88}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 13, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 10, "steps": 180, "secs": 2.76}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 13, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 10, "steps": 180, "secs": 2.16}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 13, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 10, "steps": 180, "secs": 2.31}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 13, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 10, "steps": 180, "secs": 1.92}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 14, "method": "greedy", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 23, "steps": 180, "secs": 1.16}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 14, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 12, "steps": 180, "secs": 1.18}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 14, "method": "greedy_look", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 10, "steps": 180, "secs": 1.99}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 14, "method": "rl_v2", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 33, "steps": 180, "secs": 3.15}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 14, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 21, "steps": 180, "secs": 3.13}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 14, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 10, "steps": 180, "secs": 2.59}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 14, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 10, "steps": 180, "secs": 1.91}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 14, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 10, "steps": 180, "secs": 2.16}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 14, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 10, "steps": 180, "secs": 1.87}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 14, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 10, "steps": 180, "secs": 2.8}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 14, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 10, "steps": 180, "secs": 1.84}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 14, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 10, "steps": 180, "secs": 2.16}
+{"manifold": "5_2(7,1)", "budget": 180, "scramble": 14, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 10, "steps": 180, "secs": 1.98}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 0, "method": "greedy", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 10, "steps": 600, "secs": 2.46, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 0, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 10, "steps": 600, "secs": 2.45, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 0, "method": "greedy_look", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 10, "steps": 600, "secs": 3.33, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 0, "method": "rl_v2", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 16, "steps": 600, "secs": 5.52, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 0, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 42, "steps": 600, "secs": 10.89, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 0, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 10, "steps": 600, "secs": 5.91, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 0, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 10, "steps": 600, "secs": 6.01, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 0, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 10, "steps": 600, "secs": 5.2, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 0, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 10, "steps": 600, "secs": 4.73, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 0, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 10, "steps": 600, "secs": 5.6, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 0, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 10, "steps": 600, "secs": 4.49, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 0, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 10, "steps": 600, "secs": 5.5, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 0, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": 5766069580047246684, "best": 10, "steps": 600, "secs": 4.97, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 1, "method": "greedy", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 10, "steps": 600, "secs": 2.11, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 1, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 10, "steps": 600, "secs": 1.87, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 1, "method": "greedy_look", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 10, "steps": 600, "secs": 3.74, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 1, "method": "rl_v2", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 13, "steps": 600, "secs": 5.47, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 1, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 12, "steps": 600, "secs": 7.96, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 1, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 10, "steps": 600, "secs": 7.46, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 1, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 10, "steps": 600, "secs": 5.83, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 1, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 10, "steps": 600, "secs": 4.67, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 1, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 10, "steps": 600, "secs": 4.14, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 1, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 10, "steps": 600, "secs": 7.04, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 1, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 10, "steps": 600, "secs": 5.01, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 1, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 10, "steps": 600, "secs": 6.06, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 1, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": 2979651288736537846, "best": 10, "steps": 600, "secs": 4.89, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 2, "method": "greedy", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 14, "steps": 600, "secs": 1.78, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 2, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 10, "steps": 600, "secs": 1.61, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 2, "method": "greedy_look", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 18, "steps": 600, "secs": 3.44, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 2, "method": "rl_v2", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 19, "steps": 600, "secs": 6.63, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 2, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 20, "steps": 600, "secs": 5.71, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 2, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 10, "steps": 600, "secs": 4.93, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 2, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 10, "steps": 600, "secs": 3.48, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 2, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 10, "steps": 600, "secs": 4.82, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 2, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 10, "steps": 600, "secs": 4.42, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 2, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 10, "steps": 600, "secs": 4.82, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 2, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 10, "steps": 600, "secs": 4.14, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 2, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 10, "steps": 600, "secs": 4.74, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 2, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": 848833483340257246, "best": 10, "steps": 600, "secs": 4.07, "check": "ok (H1 + volume)"}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 3, "method": "greedy", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 10, "steps": 600, "secs": 2.72}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 3, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 10, "steps": 600, "secs": 2.25}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 3, "method": "greedy_look", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 10, "steps": 600, "secs": 3.45}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 3, "method": "rl_v2", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 12, "steps": 600, "secs": 4.9}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 3, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 18, "steps": 600, "secs": 5.98}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 3, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 10, "steps": 600, "secs": 6.85}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 3, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 10, "steps": 600, "secs": 4.92}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 3, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 10, "steps": 600, "secs": 6.24}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 3, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 10, "steps": 600, "secs": 3.83}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 3, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 10, "steps": 600, "secs": 6.51}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 3, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 10, "steps": 600, "secs": 4.78}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 3, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 10, "steps": 600, "secs": 5.65}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 3, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": -5085347397776728853, "best": 10, "steps": 600, "secs": 4.72}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 4, "method": "greedy", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 13, "steps": 600, "secs": 2.54}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 4, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 10, "steps": 600, "secs": 2.18}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 4, "method": "greedy_look", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 10, "steps": 600, "secs": 2.91}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 4, "method": "rl_v2", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 24, "steps": 600, "secs": 9.07}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 4, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 10, "steps": 600, "secs": 8.88}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 4, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 10, "steps": 600, "secs": 6.5}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 4, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 10, "steps": 600, "secs": 5.5}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 4, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 10, "steps": 600, "secs": 4.68}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 4, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 10, "steps": 600, "secs": 4.46}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 4, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 10, "steps": 600, "secs": 7.63}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 4, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 10, "steps": 600, "secs": 5.13}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 4, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 10, "steps": 600, "secs": 5.61}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 4, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": -9155794257423069032, "best": 10, "steps": 600, "secs": 5.48}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 5, "method": "greedy", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 17, "steps": 600, "secs": 2.32}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 5, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 10, "steps": 600, "secs": 2.12}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 5, "method": "greedy_look", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 10, "steps": 600, "secs": 3.56}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 5, "method": "rl_v2", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 21, "steps": 600, "secs": 5.78}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 5, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 10, "steps": 600, "secs": 5.99}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 5, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 10, "steps": 600, "secs": 5.14}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 5, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 10, "steps": 600, "secs": 3.43}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 5, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 10, "steps": 600, "secs": 3.91}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 5, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 10, "steps": 600, "secs": 3.19}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 5, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 10, "steps": 600, "secs": 5.58}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 5, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 10, "steps": 600, "secs": 4.02}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 5, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 10, "steps": 600, "secs": 5.54}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 5, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": -8234198635533629228, "best": 10, "steps": 600, "secs": 4.04}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 6, "method": "greedy", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 10, "steps": 600, "secs": 3.0}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 6, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 10, "steps": 600, "secs": 2.69}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 6, "method": "greedy_look", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 10, "steps": 600, "secs": 3.64}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 6, "method": "rl_v2", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 16, "steps": 600, "secs": 6.43}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 6, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 27, "steps": 600, "secs": 11.71}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 6, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 10, "steps": 600, "secs": 5.25}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 6, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 10, "steps": 600, "secs": 3.78}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 6, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 10, "steps": 600, "secs": 4.7}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 6, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 10, "steps": 600, "secs": 4.06}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 6, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 10, "steps": 600, "secs": 7.14}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 6, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 10, "steps": 600, "secs": 4.16}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 6, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 10, "steps": 600, "secs": 5.12}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 6, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": 7769280055450942440, "best": 10, "steps": 600, "secs": 4.23}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 7, "method": "greedy", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 10, "steps": 600, "secs": 2.14}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 7, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 10, "steps": 600, "secs": 1.76}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 7, "method": "greedy_look", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 10, "steps": 600, "secs": 2.84}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 7, "method": "rl_v2", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 16, "steps": 600, "secs": 6.15}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 7, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 13, "steps": 600, "secs": 7.43}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 7, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 10, "steps": 600, "secs": 5.01}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 7, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 10, "steps": 600, "secs": 3.38}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 7, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 10, "steps": 600, "secs": 4.46}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 7, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 10, "steps": 600, "secs": 3.99}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 7, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 10, "steps": 600, "secs": 5.07}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 7, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 10, "steps": 600, "secs": 3.83}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 7, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 10, "steps": 600, "secs": 4.63}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 7, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": 2785047727827858332, "best": 10, "steps": 600, "secs": 4.7}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 8, "method": "greedy", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 10, "steps": 600, "secs": 1.71}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 8, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 10, "steps": 600, "secs": 1.64}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 8, "method": "greedy_look", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 10, "steps": 600, "secs": 2.6}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 8, "method": "rl_v2", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 15, "steps": 600, "secs": 5.71}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 8, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 24, "steps": 600, "secs": 6.96}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 8, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 10, "steps": 600, "secs": 4.82}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 8, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 10, "steps": 600, "secs": 3.59}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 8, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 10, "steps": 600, "secs": 4.37}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 8, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 10, "steps": 600, "secs": 4.27}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 8, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 10, "steps": 600, "secs": 4.95}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 8, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 10, "steps": 600, "secs": 3.77}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 8, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 10, "steps": 600, "secs": 4.92}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 8, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": -2703505290915997791, "best": 10, "steps": 600, "secs": 4.15}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 9, "method": "greedy", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 10, "steps": 600, "secs": 2.54}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 9, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 10, "steps": 600, "secs": 1.85}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 9, "method": "greedy_look", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 10, "steps": 600, "secs": 2.85}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 9, "method": "rl_v2", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 16, "steps": 600, "secs": 5.15}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 9, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 28, "steps": 600, "secs": 7.32}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 9, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 10, "steps": 600, "secs": 5.44}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 9, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 10, "steps": 600, "secs": 3.59}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 9, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 10, "steps": 600, "secs": 4.11}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 9, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 10, "steps": 600, "secs": 4.05}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 9, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 10, "steps": 600, "secs": 5.88}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 9, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 10, "steps": 600, "secs": 4.15}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 9, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 10, "steps": 600, "secs": 5.21}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 9, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": -36904563745542629, "best": 10, "steps": 600, "secs": 5.11}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 10, "method": "greedy", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 10, "steps": 600, "secs": 2.28}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 10, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 16, "steps": 600, "secs": 2.87}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 10, "method": "greedy_look", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 10, "steps": 600, "secs": 2.87}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 10, "method": "rl_v2", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 13, "steps": 600, "secs": 6.06}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 10, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 13, "steps": 600, "secs": 7.08}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 10, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 10, "steps": 600, "secs": 6.72}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 10, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 10, "steps": 600, "secs": 3.48}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 10, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 10, "steps": 600, "secs": 4.16}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 10, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 10, "steps": 600, "secs": 4.18}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 10, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 10, "steps": 600, "secs": 6.75}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 10, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 10, "steps": 600, "secs": 4.9}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 10, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 10, "steps": 600, "secs": 6.39}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 10, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": -1997354728497242605, "best": 10, "steps": 600, "secs": 5.39}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 11, "method": "greedy", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 13, "steps": 600, "secs": 1.24}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 11, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 10, "steps": 600, "secs": 1.47}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 11, "method": "greedy_look", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 10, "steps": 600, "secs": 3.07}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 11, "method": "rl_v2", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 26, "steps": 600, "secs": 8.29}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 11, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 25, "steps": 600, "secs": 6.43}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 11, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 10, "steps": 600, "secs": 6.55}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 11, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 10, "steps": 600, "secs": 3.87}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 11, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 10, "steps": 600, "secs": 4.36}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 11, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 10, "steps": 600, "secs": 4.36}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 11, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 10, "steps": 600, "secs": 6.76}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 11, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 10, "steps": 600, "secs": 6.01}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 11, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 10, "steps": 600, "secs": 6.44}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 11, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": 7084095611556499301, "best": 10, "steps": 600, "secs": 5.17}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 12, "method": "greedy", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 10, "steps": 600, "secs": 1.76}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 12, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 10, "steps": 600, "secs": 1.69}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 12, "method": "greedy_look", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 10, "steps": 600, "secs": 3.35}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 12, "method": "rl_v2", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 20, "steps": 600, "secs": 10.45}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 12, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 22, "steps": 600, "secs": 9.0}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 12, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 10, "steps": 600, "secs": 5.16}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 12, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 10, "steps": 600, "secs": 3.91}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 12, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 10, "steps": 600, "secs": 3.77}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 12, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 10, "steps": 600, "secs": 3.48}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 12, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 10, "steps": 600, "secs": 5.24}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 12, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 10, "steps": 600, "secs": 5.7}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 12, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 10, "steps": 600, "secs": 5.9}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 12, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": 7522933139856980528, "best": 10, "steps": 600, "secs": 4.73}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 13, "method": "greedy", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 10, "steps": 600, "secs": 2.33}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 13, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 13, "steps": 600, "secs": 2.47}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 13, "method": "greedy_look", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 10, "steps": 600, "secs": 4.94}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 13, "method": "rl_v2", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 16, "steps": 600, "secs": 7.08}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 13, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 24, "steps": 600, "secs": 8.19}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 13, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 10, "steps": 600, "secs": 4.57}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 13, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 10, "steps": 600, "secs": 3.35}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 13, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 10, "steps": 600, "secs": 4.1}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 13, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 10, "steps": 600, "secs": 4.36}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 13, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 10, "steps": 600, "secs": 4.59}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 13, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 10, "steps": 600, "secs": 3.66}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 13, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 10, "steps": 600, "secs": 4.36}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 13, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": 8182470300994299331, "best": 10, "steps": 600, "secs": 3.7}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 14, "method": "greedy", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 10, "steps": 600, "secs": 2.05}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 14, "method": "greedy_bal", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 10, "steps": 600, "secs": 1.86}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 14, "method": "greedy_look", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 10, "steps": 600, "secs": 2.97}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 14, "method": "rl_v2", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 23, "steps": 600, "secs": 9.25}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 14, "method": "rl_v2_ft", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 14, "steps": 600, "secs": 6.84}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 14, "method": "rl_v3_ens", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 10, "steps": 600, "secs": 4.71}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 14, "method": "rl_v3_s0", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 10, "steps": 600, "secs": 4.27}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 14, "method": "rl_v3_s1", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 10, "steps": 600, "secs": 6.52}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 14, "method": "rl_v3_s2", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 10, "steps": 600, "secs": 5.21}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 14, "method": "rl_v3p_ens", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 10, "steps": 600, "secs": 5.02}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 14, "method": "rl_v3p_s0", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 10, "steps": 600, "secs": 5.28}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 14, "method": "rl_v3p_s1", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 10, "steps": 600, "secs": 6.14}
+{"manifold": "5_2(7,1)", "budget": 600, "scramble": 14, "method": "rl_v3p_s2", "target": 10, "start": 100, "start_sig": -1158246704484465939, "best": 10, "steps": 600, "secs": 5.15}

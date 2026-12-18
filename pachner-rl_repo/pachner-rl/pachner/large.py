@@ -8,7 +8,7 @@ import time
 import numpy as np
 
 from pachner.data import build_mcomplex
-from pachner.env import action_features, env_from_mcomplex, legal_actions
+from pachner.env import action_features, apply_action, env_from_mcomplex, legal_actions
 
 LARGE_TARGET_TETS = 100
 SUCCESS_BONUS = 5.0
@@ -28,7 +28,7 @@ def grow_to_exact_tets(base_triangulation, target_tets=100, seed=0,
         if attempts >= max_attempts:
             raise RuntimeError(f"Could not reach {target_tets} tetrahedra; at {len(mc.Tetrahedra)}.")
         attempts += 1
-        acts = legal_actions(mc)
+        acts = legal_actions(mc, legacy=True)      # legacy list: identical scrambles to the original study
         grow = [a for a in acts if a[0] == "2-3"]
         neutral = [a for a in acts if a[0] == "4-4"]
         if neutral and rng.random() < four_four_probability:
@@ -39,15 +39,7 @@ def grow_to_exact_tets(base_triangulation, target_tets=100, seed=0,
             action = rng.choice(neutral)
         else:
             raise RuntimeError("No legal 2-3 or 4-4 move is available.")
-        try:
-            if action[0] == "2-3":
-                ok = mc.two_to_three(action[2], action[1], must_succeed=False)
-            else:
-                ok = mc.four_to_four(action[1].get_arrow(), must_succeed=False)
-        except Exception:
-            ok = False
-        if ok:
-            mc.rebuild()
+        if apply_action(mc, action):
             history.append(action[0])
     return mc, history
 
@@ -59,6 +51,7 @@ def check_manifold(mc, ref_volume, ref_homology, rescue_tries=25):
     # only for a hyperbolic filling. If it did not converge, re-derive a fresh
     # closed triangulation of the same manifold and re-solve, up to
     # rescue_tries times. Homology is the weaker fallback check.
+    mc.rebuild()                      # the environment only keeps face and edge classes up to date
     Mx = mc.snappy_manifold()
     if str(Mx.homology()) != ref_homology:
         return "MISMATCH (H1)"
